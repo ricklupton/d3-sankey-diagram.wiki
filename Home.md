@@ -86,6 +86,19 @@ If *value* is specified, set the height of the diagram, otherwise return the cur
 
 If called with an argument, set the margins of the diagram, otherwise return the current value.
 
+### Transitions
+
+<a name="duration" href="Home#duration">#</a> diagram.<b>duration</b>([<i>duration</i>])
+
+If *duration* is specified as a number, sets the transition duration in milliseconds. If *duration* is `null`, transitions are disabled. If *duration* is not specified, return the current duration.
+
+Transitions are not fully supported by `jsdom`, so to use the diagram with node, you need to call
+```js
+diagram.duration(null);
+```
+
+### Data
+
 <a name="scale" href="Home#scale">#</a> diagram.<b>scale</b>([<i>scale</i>])
 
 If *scale* is specified as a number, sets the diagram scale. If *scale* is `null`, the scale will be reset and automatically calculated the next time the diagram is called. If *scale* is not specified, return the current scale.
